@@ -35,6 +35,6 @@ class BookControllerTest {
     @Test
     void returnsVersion() throws Exception {
         mvc.perform(get("/api/version")).andExpect(status().isOk())
-           .andExpect(jsonPath("$.app").value("wrong-api"));
+           .andExpect(jsonPath("$.app").value("book-api"));
     }
 }
